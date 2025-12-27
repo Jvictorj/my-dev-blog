@@ -1,24 +1,58 @@
-# Sistema operacional
+
+#==================================
+# Sistema Operacional
+#==================================
 .DS_Store
 Thumbs.db
 
+#==================================
 # Logs
+#==================================
 *.log
 
-# Dependências (caso use futuramente)
-node_modules/
-vendor/
-
+#==================================
 # Build / cache
+#==================================
 dist/
 build/
 .cache/
 
+#==================================
+# Front-end (HTML/CSS/JS)
+#==================================
+dist/
+build/
+.cache/
+
+#==================================
+# Java / Spring Boot
+#==================================
+target/
+*.class
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+# Gradle
+.gradle/
+build/
+
+#==================================
 # Variáveis de ambiente
+#==================================
 .env
 .env.*
 
-# IDEs / Editores
+#==================================
+# IDEs e Editores
+#==================================
 .vscode/
 .idea/
 *.swp
+*.swo
+
+#==================================
+# Outros
+#==================================
+*.iml
