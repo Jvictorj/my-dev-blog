@@ -1,0 +1,24 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependências (caso use futuramente)
+node_modules/
+vendor/
+
+# Build / cache
+dist/
+build/
+.cache/
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# IDEs / Editores
+.vscode/
+.idea/
+*.swp

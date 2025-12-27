@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Articles - Luke Berry</title>
+    <meta name="description" content="Luke Berry's articles">
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+     <header class="header">
+        <nav class="nav">
+            <a href="../../index.html" class="nav-brand" aria-label="Back to home">
+                <div class="back-arrow">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </div>
+                <div class="nav-brand-content">
+                    <div class="nav-brand-text">
+                        Luke Berry
+                        <span class="nav-brand-subtitle">Software Engineer</span>
+                    </div>
+                </div>
+            </a>
+            <div class="nav-links">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.4">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <a href="../projects/projects.html" class="nav-link" data-page="projects">
+                    /projects
+                    <svg class="active-indicator" width="8" height="8" viewBox="0 0 24 24">
+                        <polygon points="12,2 2,22 22,22"></polygon>
+                    </svg>
+                </a>
+                <a href="articles.html" class="nav-link" data-page="articles">
+                    /articles
+                    <svg class="active-indicator" width="8" height="8" viewBox="0 0 24 24">
+                        <polygon points="12,2 2,22 22,22"></polygon>
+                    </svg>
+                </a>
+                <a href="../../about.html" class="nav-link" data-page="about">
+                    /about
+                    <svg class="active-indicator" width="8" height="8" viewBox="0 0 24 24">
+                        <polygon points="12,2 2,22 22,22"></polygon>
+                    </svg>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+
+    <main class="main">
+        <h1 class="page-title">Articles</h1>
+        
+        <section class="articles-list">
+            <a href="article-seu-titulo.html" class="article-item">
+                <div class="article-info">
+                    <span>Título do Artigo</span>
+                    <span class="article-tags">
+                        <span>#tag1</span>
+                        <span>#tag2</span>
+                    </span>
+                </div>
+                <span class="article-date">Mês/Ano</span>
+            </a>
+
+            <a href="article-raycast-second-impressions.html" class="article-item">
+                <div class="article-info">
+                    <span>Raycast: Second Impressions</span>
+                    <span class="article-tags">
+                        <span>#productivity</span>
+                        <span>#tools</span>
+                    </span>
+                </div>
+                <span class="article-date">Nov/2024</span>
+            </a>
+
+            <a href="article-how-not-to-get-a-job-in-spain.html" class="article-item">
+                <div class="article-info">
+                    <span>How not to get a job in Spain</span>
+                    <span class="article-tags">
+                        <span>#career</span>
+                        <span>#personal</span>
+                    </span>
+                </div>
+                <span class="article-date">Sep/2024</span>
+            </a>
+
+            <a href="article-frontend-debugging-101.html" class="article-item">
+                <div class="article-info">
+                    <span>Frontend Debugging 101</span>
+                    <span class="article-tags">
+                        <span>#web</span>
+                        <span>#tutorial</span>
+                    </span>
+                </div>
+                <span class="article-date">Jul/2024</span>
+            </a>
+        </section>
+
+        <button id="scroll-to-top-desktop" class="scroll-to-top-desktop" aria-label="Scroll to top">
+            Back to top
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                <line x1="12" y1="19" x2="12" y2="5"></line>
+                <polyline points="5 12 12 5 19 12"></polyline>
+            </svg>
+        </button>
+        <button id="scroll-to-top-mobile" class="scroll-to-top-mobile" aria-label="Scroll to top">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                <line x1="12" y1="19" x2="12" y2="5"></line>
+                <polyline points="5 12 12 5 19 12"></polyline>
+            </svg>
+        </button>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="https://github.com/LukeberryPi/blog" target="_blank">Code</a>
+            <a href="rss.xml" target="_blank">RSS Feed</a>
+            <a href="https://x.com/LukeberryPi" target="_blank">@LukeberryPi</a>
+        </div>
+        <blockquote class="footer-quote">Smile, you're alive :)</blockquote>
+    </footer>
+
+    <script src="../../assets/js/script.js"></script>
+</body>
+</html>
